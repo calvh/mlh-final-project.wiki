@@ -2,7 +2,7 @@ Welcome to the mlh-final-project wiki!
 
 ## Git workflow for new branch
 1. Create issue on GH
-2. Update local `main` branch to latest
+2. Update local `main` branch to latest `git checkout main && git pull`
 3. Create branch with name `<issue#>-<description>` and switch to it e.g., `git checkout -b 456-my-new-branch`
 4. Make changes, commit e.g., `git add newfile.js && git commit -m "Add newfile.js to fix stuff"`
 5. (optional) If branch is outdated, rebase/merge with `main` e.g., `git rebase origin/main` OR `git merge origin/main`
