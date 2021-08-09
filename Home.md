@@ -24,4 +24,4 @@ If you are currently working on a branch but would like to update your `main` br
 5. Do a rebase or merge to update your branch with the latest `main` e.g., `git rebase main` or `git merge main`
 6. (optional) If you stashed your changes, apply them e.g., `git stash apply`
 
-For steps 5 and 6 you might have to resolve conflicts. Usually you want to keep your own changes since they are the latest changes. If confused, discuss with your group which changes to keep.
+For steps 5 and 6 you might have to resolve some conflicts. Usually you want to keep your own changes since they are the latest changes. If you are confused, please discuss with your group on which changes to keep.
