@@ -3,15 +3,15 @@ Welcome to the mlh-final-project wiki!
 ## Git workflow for new branch
 1. Create issue on GH
 2. Update local `main` branch to latest `git checkout main && git pull`
-3. Create branch with name `<issue#>-<description>` and switch to it e.g., `git checkout -b 456-my-new-branch`
+3. Create branch with name `issue_number-description` and switch to it e.g., `git checkout -b 42-my-new-branch`
 4. Make changes and stage them e.g., `git add newfile.js`
-5. Check that the appropriate files are staged e.g., `git status`
+5. Check that the appropriate files are staged `git status`
 6. Commit the changes e.g., `git commit -m "Fix bug with login"`
-7. (optional) If branch is outdated, rebase OR merge with `main` e.g., `git rebase origin/main` OR `git merge origin/main`
-8. Push to remote branch with same name (`git push -u origin [branch]`)
+7. (optional) If branch is outdated, rebase OR merge with `origin/main` `git rebase origin/main` OR `git merge origin/main`
+8. Push to remote branch with same name e.g., `git push -u origin 42-my-new-branch`
 9. Merge branch on GH, closing issue, and delete branch on GH after
 10. Update local copy with `git pull origin main:main`
-11. (optional) Checkout to `main` and delete local branch e.g., `git checkout main && git branch -d 456-my-new-branch`
+11. (optional) Checkout to `main` and delete local branch e.g., `git checkout main && git branch -d 42-my-new-branch`
 
 ## Updating your branch while it is still in progress
 If you are currently working on a branch but would like to update your `main` branch to the latest:
